@@ -1,0 +1,69 @@
+commit 2a96019a08827a02528c6799978f7d9538e68c3f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Feb 9 20:57:45 2015 +0100
+
+    * Mon Feb 09 2015 stephane de Labrusse <stephdl@de-labrusse.fr> 1.2-6.sme
+    - Add usr/share/wordpress/wp-content in the default server backup
+
+commit a51a9d96860db8b452a01dc855cae70daa5b4450
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Thu Dec 25 11:55:09 2014 +0100
+
+    * Thu Dec 25 2014 stephane de Labrusse <stephdl@de-labrusse.fr> 1.2-5.sme
+    - Force the "Salt property" to enabled
+
+commit 5d5a2c99eff243b4cc65ddc177eeb84ef5609aa3
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Nov 9 14:10:30 2014 +0100
+
+    * Sun Nov 9 2014 stephane de Labrusse <stephdl@de-labrusse.fr> 1.2-4.sme
+    - Corrected a typo in the virtualhost https redirection
+
+commit 3f7f15a1ca836b4d37191f793e2c94523c5e0fe8
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed Oct 15 18:26:04 2014 +0200
+
+    * Wed Oct 15 2014 stephane de Labrusse <stephdl@de-labrusse.fr> 1.2-3.sme
+    - Thanks to Remi Collet for the help to resolve the bug
+    - define(DISALLOW_FILE_MODS, false); :)
+
+commit 361fc275beef6a4e263383d20284a4120a396d63
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Tue Sep 2 22:36:22 2014 +0200
+
+    added console-save to event in createlinks
+
+commit a53a2d0446ab66ec9fa6413ec7deff7cd06e1a4d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Tue Sep 2 22:28:02 2014 +0200
+
+    - changed db {wordpress}{phrase} to {wordpress}{Salt}
+     and spec update
+
+commit c246567585bc81d3a71c87182fdc4b1c57ddf595
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Tue Sep 2 22:16:06 2014 +0200
+
+    * Wed Jun 20 2014 stephane de Labrusse <stephdl@de-labrusse.fr> 1.2-2.sme
+    - corrected the lack of module MIME::Base64 [SME: 8548]
+    - corrected the new ownership of www on /etc/wordpress [SME: 8546]
+    - added templates.metadata to root,www 0640 on /etc/wordpress/wp-config.php
+
+commit e09fbbe3e40ba4762bdc6e9f1985145cae251e5d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jun 20 11:10:09 2014 +0200
+
+    spec clean up
+
+commit 5deb62300a65143c6204e408f1d843555ae96cb2
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jun 20 00:45:06 2014 +0200
+
+    * Wed Jun 20 2014 stephane de Labrusse <stephdl@de-labrusse.fr> 1.2-1.sme
+    - initial release to sme9
+
+commit ff45842296d383a4bd55ff27e20887d982dcbfc3
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jun 20 00:40:28 2014 +0200
+
+    first commit to SME Server 9
